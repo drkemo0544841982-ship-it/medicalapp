@@ -1,0 +1,697 @@
+.header{
+    width: 100%;
+    height: 50px;
+    background-color: blue;
+    overflow: auto;
+    position: fixed;
+}
+*{
+    margin: 0;
+}
+.img1{
+    width: 60px;
+    height: 50px;
+    margin-left: 80px;
+    float: left;
+}
+.list1{
+    float: right;
+    margin-right: 50px;
+}
+/* nesting */
+.list1 li{
+    list-style-type:none;
+    display: inline-block;
+    margin-top: 15px;
+    margin-right: 20px;
+}
+.list1 li a{
+    text-decoration: none;
+    color: white;
+}
+/* ------------------------------------------------------main-------------------------------------------- */
+.parent{
+    width: 100%;
+    height:100vh;
+    background-image: url("images/2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.overley{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+.content{
+    width: 50%;
+    height: 90px;
+    position: absolute;
+    top: 45%;
+    left: 25%;
+    text-align: center;
+}
+.mh1{
+    font-size: 45px;
+    color: white;
+}
+.mp1{
+    font-size: 18px;
+    color: white;
+    margin-top: 7px;
+    margin-bottom: 7px;
+}
+.mb1{
+    width: 110px;
+    height: 40px;
+    border-radius: 6px;
+    background-color:rgb(225, 225, 33) ;
+    color: white;
+    font-size: 15px;
+}
+.mb2{
+    width: 110px;
+    height: 40px;
+    border-radius: 6px;
+    background-color:blue ;
+    color: white;
+    font-size: 15px;
+}
+.mb1:hover{
+    opacity: 0.6;
+}
+.mb2:hover{
+    opacity: 0.6;
+}
+/* ---------------------------------section1----------------------------------------- */
+.parent2{
+    width: 100%;
+    height: 100vh;
+}
+.s1h1{
+    text-align: center;
+    font-size: 45px;
+    padding-top: 120px;
+}
+.line{
+    width: 70px;
+    border: 3px solid blue;
+    margin: auto;
+}
+.child1{
+    width: 360px;
+    height: 270px;
+    border: 1px solid gray;
+    float: left;
+    margin-left: 20px;
+    text-align: center;
+}
+.parent3{
+    overflow: auto;
+    margin-left: 170px;
+    margin-top: 50px;
+}
+.i1{
+    font-size: 30px;
+    color: blue;
+    padding-top: 17px;
+}
+.child1::after{
+    content: "";
+    position: absolute;
+
+    width: 0;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color: rgba(0, 0, 0, 0.6);
+    transition: 0.3s;
+}
+.child1:hover::after{
+    width: 100%;
+    height: 100%;
+}
+.child1{
+    position: relative;
+}
+.child1 h2{
+    font-size: 30px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+.child1 p {
+    font-size: 20px;
+    color: gray;
+    margin-bottom: 10px;
+}
+.child1 a{
+    font-size: 25px;
+    text-decoration: none;
+    color: rgb(27, 27, 95);
+}
+/* --------------------------------------section2---------------------------------------------- */
+.pp{
+    width: 100%;
+    height: 150vh;
+    background-color: rgb(184, 184, 184);
+}
+.c{
+    width: 300px;
+    height: 300px;
+    border: 1px solid gray;
+    float: left;
+    margin-left: 50px;
+    text-align: center;
+    background-color: white;
+}
+.p11{
+    overflow: auto;
+    padding-top: 60px;
+    margin-left: 200px;
+}
+.c img{
+    width: 240px;
+    height: 300px;
+}
+.con{
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    visibility: hidden;
+}
+.c:hover .con{
+    visibility: visible;
+}
+.c{
+    position: relative;
+}
+.con h2{
+    margin-top: 100px;
+    color: aqua;
+}
+.con p{
+    color: white;
+    font-size: 20px;
+}
+.con i{
+    font-size: 30px;
+    color: blue;
+    background-color: aqua;
+}
+/* --------------------------section3------------------------ */
+.sec3{
+    width: 100%;
+    height: 120vh;
+}
+.c3{
+    width: 370px;
+    height: 220px;
+    border: 1px solid gray;
+    float: left;
+    margin-left: 40px;
+}
+.ps3{
+    overflow: auto;
+    margin-top: 40px;
+    margin-left: 130px;
+}
+.c3 i{
+    font-size: 30px;
+    margin-top: 40px;
+    color: blue;
+    margin-left: 25px;
+}
+.c3 h2{
+    display: inline-block;
+    margin-left: 20px;
+    font-size: 30px;
+}
+.c3 p{
+    margin-left: 80px;
+    color: gray;
+    margin-top: 20px;
+    font-size: 25px;
+}
+.c3::after{
+    content: "";
+    position: absolute;
+
+    width: 0;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color: rgba(0, 0, 0, 0.5);
+    transition: 0.5s;
+}
+.c3:hover::after{
+    width: 100%;
+    height: 100%;
+}
+.c3{
+    position: relative;
+}
+/* ------------------------section4------------------------ */
+.sec4{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(243, 243, 243);
+}
+.ps4{
+    overflow: auto;
+}
+.cs4{
+    float: left;
+    width: 45%;
+}
+.cs44{
+    float: right;
+    width: 45%
+}
+.cs44 img{
+    width: 83%;
+    height: 88vh;
+    margin-top: 13vh;
+} 
+.s1h2{
+    margin-left: 50px;
+    font-size: 45px;
+    padding-top: 120px;
+}
+.line2{
+    width: 70px;
+    border: 3px solid blue;
+    margin-left: 50px;
+}
+.h31{
+    color: gray;
+    margin-left: 50px;
+    
+}
+.ii{
+    color: blue;
+    margin-left: 50px;
+    font-size: 35px;
+}
+.h32{
+    color: gray;
+    display: inline-block;
+    margin-left: 10px;
+}
+/*----------------section5---------------------*/
+.sec5{
+    width: 100%;
+    height: 300px;
+    background-image: url("images/11.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.ps5{
+    overflow: auto;
+}
+.cs5{
+    float: left;
+    text-align: center;
+    margin-top: 110px;
+    margin-left: 200px;
+}
+.cs5 i{
+    font-size: 35px;
+    color: blue;
+    margin-bottom: 5px;
+}
+.cs5 h2{
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+/*----------------section6---------------------*/
+.sec6{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(243, 243, 243);
+}
+.cs6{
+    width: 330px;
+    height: 370px;
+    border: 1px solid gray;
+    margin-left: 50px;
+    text-align: center;
+}
+.ps6{
+    display: flex;
+    margin-top: 50px;
+    margin-left: 130px;
+}
+.cs6 h2{
+    color: gray;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+.cir{
+    width: 100px;
+    height: 100px;
+    border: 3px solid blue;
+    border-radius: 50%;
+    margin: auto;
+}
+.cir h2{
+    margin-top: 10px;
+    font-size: 35px;
+    margin-bottom: 2px;
+    color: black;
+}
+.cir p{
+    color: black;
+}
+.cs6 p{
+    font-size: 20px;
+    color: gray;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.cir p{
+    color: black;
+    margin-top: 2px;
+    margin-bottom: 0px;
+}
+.cs6 button{
+    width: 130px;
+    height: 30px;
+    border: 3px solid blue;
+    background-color: rgb(243, 243, 243);
+}
+.cs6::after{
+    content:"";
+    position: absolute;
+
+    width: 100%;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color: rgba(0, 0, 0, 0.5);
+    transition: 1s;
+}
+.cs6:hover::after{
+    width: 100%;
+    height: 100%;
+}
+.cs6{
+    position: relative;
+}
+.cs6:hover h2{
+     color: lightblue;
+}
+.cs6:hover .p8{
+     color: lightblue;
+}
+/*---------------section7--------------------*/
+.sec7{
+    width: 100%;
+    height: 300px;
+    background-image: url("images/WhatsApp\ Image\ 2026-04-03\ at\ 2.22.29\ PM.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.ps7{
+    display: flex;
+}
+.image7{
+    height: 100px;
+    width: 100px;
+    background-color: white;
+    border-radius: 50%;
+}
+.image7 img{
+    width: 65px;
+    height: 80px;
+    border-radius: 10px;
+    margin-left: 17px;
+    margin-top: 10px;
+}
+.cs7{
+    margin-top: 70px;
+    margin-left: 20px;
+}
+.ps7{
+    margin-left: 270px;
+}
+/*--------------section8--------------*/
+.sec8{
+    width: 100%;
+    height: 70vh;
+}
+.ps8{
+    display: flex;
+    margin-top: 60px;
+    margin-left: 100px;
+}
+.cs8{
+    width: 300px;
+    height: 300px;
+    margin-left: 80px;
+    background-color: rgb(208, 206, 206);
+    text-align: center;
+}
+.im8{
+    width: 250px;
+    height: 170px;
+    background-image: url("images/WhatsApp\ Image\ 2026-04-10\ at\ 2.36.57\ PM-2.jpeg");
+    background-repeat: no-repeat;
+    background-size:100% 100% ;
+    margin-left: 25px;
+    margin-top: 20px;
+}
+.im82{
+    width: 250px;
+    height: 170px;
+    background-image: url("images/WhatsApp\ Image\ 2026-04-10\ at\ 2.36.57\ PM.jpeg");
+    background-repeat: no-repeat;
+    background-size:100% 100% ;
+    margin-left: 25px;
+    margin-top: 20px;
+}
+.im83{
+    width: 250px;
+    height: 170px;
+    background-image: url("images/WhatsApp\ Image\ 2026-04-10\ at\ 2.36.57\ PM-3.jpeg");
+    background-repeat: no-repeat;
+    background-size:100% 100% ;
+    margin-left: 25px;
+    margin-top: 20px;
+}
+.cs8 h2{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+.cs8 p{
+    color: gray;
+}
+.iii{
+    width: 40px;
+    height: 115px;
+    background-color: rgb(69, 64, 131);
+    float: right;
+    visibility: hidden;
+}
+.iii i{
+    font-size: 25px;
+    color: white;
+    margin-top: 10px;
+}
+.cs8:hover .iii{
+    visibility: visible;
+}
+.cs8:hover h2{
+    color: white;
+}
+.cs8:hover p{
+    color: blue;
+}
+.cs8::after{
+    content: "";
+    position: absolute;
+
+    width: 100%;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color: rgba(0, 0, 0, 0.5);
+    transition: 1s;
+}
+.cs8:hover::after{
+    width: 100%;
+    height: 100%;
+}
+.cs8{
+    position: relative;
+}
+/*---------*/
+.im8::after{
+    content: "";
+    position: absolute;
+
+    width: 100%;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color: rgba(0, 0, 0, 0.5);
+    transition: 1s;
+}
+.cs8:hover .im8::after{
+    width: 100%;
+    height: 100%;
+}
+.im8{
+    position: relative;
+}
+/*------------*/
+.im82::after{
+    content: "";
+    position: absolute;
+
+    width: 100%;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color: rgba(0, 0, 0, 0.5);
+    transition: 1s;
+}
+.cs8:hover .im82::after{
+    width: 100%;
+    height: 100%;
+}
+.im82{
+    position: relative;
+}
+/*------------*/
+.im83::after{
+    content: "";
+    position: absolute;
+
+    width: 100%;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color: rgba(0, 0, 0, 0.5);
+    transition: 1s;
+}
+.cs8:hover .im83::after{
+    width: 100%;
+    height: 100%;
+}
+.im83{
+    position: relative;
+}
+/*---------section9------------------*/
+.sec9{
+    width: 100%;
+    height: 120vh;
+}
+.ps9{
+    display: flex;
+    margin-top: 40px;
+    margin-left: 140px;
+}
+.cs9{
+    width: 350px;
+    height: 700px;
+    margin-left: 40px;
+}
+.cs9 img{
+    width: 300px;
+    height: 350px;
+    margin-left: 10px;
+}
+.iiii{
+    margin-left: 10px;
+    margin-top: 20px;
+}
+.iiii i{
+    margin-right: 80px;
+    color: blue;
+}
+.iiii span{
+    margin-right: 45px;
+    margin-left: 20px;
+}
+.cs9 h2{
+    margin-left: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.cs9 p{
+    margin-left: 10px;
+    margin-bottom: 25px;
+}
+.cs9 a{
+    text-decoration: none;
+    color: blue;
+    margin-left: 10px;
+}
+.cs9::after{
+    content: "";
+    position: absolute;
+
+    width: 100%;
+    height: 0;
+
+    top: 0;
+    left: 0;
+
+    background-color: rgba(0, 0, 0, 0.5);
+    transition: 1s;
+}
+.cs9:hover::after{
+    width: 100%;
+    height: 100%;
+}
+.cs9{
+    position: relative;
+}
+/*----------section10----------------------*/
+.sec10{
+    width: 100%;
+    height: 350px;
+    background-color: gray;
+    text-align: center;
+}
+.sec10 img{
+    width: 280px;
+    height: 150px;
+    margin-top: 60px;
+}
+.sec10 i{
+    margin-top: 20px;
+    font-size: 50px;
+    color: rgb(25, 49, 204);
+    margin-left: 10px;
+}
+.sec10 i:hover{
+    color: rgb(72, 112, 222);
+}
+.sec10 p{
+    margin-top: 10px;
+    color: white;
+}
+/*-------------------The end------------------------------*/
